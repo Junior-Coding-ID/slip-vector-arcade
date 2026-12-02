@@ -1,3 +1,7 @@
+[![Best Arcade Game](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![Rank](https://make.fun/badge/best-arcade-game-20261201-2000/Junior-Coding-ID/slip-vector-arcade/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![Reward](https://make.fun/badge/best-arcade-game-20261201-2000/Junior-Coding-ID/slip-vector-arcade/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+
 # SLIP VECTOR: TIDEWARD SKIMMER
 
 A paper-cut arcade dodger. Pilot a folded-paper skimmer over the
